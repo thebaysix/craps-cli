@@ -1,0 +1,14 @@
+{
+  "name": "craps-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=dist/bundle.js --format=iife",
+    "watch": "esbuild src/main.ts --bundle --outfile=dist/bundle.js --format=iife --watch",
+    "dev": "cp index.html dist/index.html && sed -i 's|dist/bundle.js|bundle.js|' dist/index.html && esbuild src/main.ts --bundle --outfile=dist/bundle.js --format=iife --servedir=dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  }
+}
